@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.str
+*.dat
+*.atl
+runs/
+console.txt
+.env
+.venv/
+.ruff_cache/

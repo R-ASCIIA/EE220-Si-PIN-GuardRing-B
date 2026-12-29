@@ -1,0 +1,15 @@
+line x loc=0 spac=0.2
+line x loc=1 spac=0.01
+line x loc=2 spac=0.2
+line y loc=0 spac=0.005
+line y loc=0.2 spac=0.005
+line y loc=0.5 spac=0.04
+line y loc=2 spac=0.3
+init silicon orientation=100 c.phos=1e14 two.d
+deposit photoresist thick=0.6 div=4
+etch photoresist left p1.x=1
+implant boron dose=169000000000000.0 energy=6.36 tilt=0 rotation=0 pearson
+strip photoresist
+diffuse time=0.5 temp=900 nitro
+structure outfile=edge.str
+quit
